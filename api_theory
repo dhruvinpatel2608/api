@@ -1,0 +1,68 @@
+🔹 REST API માટે જરૂરિયાત
+
+Node.js (runtime)
+Express.js (API framework)
+Database (MongoDB / PostgreSQL / MySQL → mostly MongoDB fresher માટે easy છે)
+Mongoose (MongoDB ODM → schema define કરવા)
+dotenv (environment variables manage કરવા માટે → .env file માં secret keys, DB URI વગેરે મુકાય)
+nodemon (auto restart development દરમિયાન)
+Postman / Thunder Client (API test કરવા)
+
+
+project-folder/
+│── node_modules/         → auto generated (npm install બાદ)
+│── src/                  → main source code
+│   │── config/           → DB connection, environment setup
+│   │    └── db.js
+│   │── models/           → mongoose models (schema)
+│   │    └── product.js
+│   │── routes/           → route files
+│   │    └── productRoutes.js
+│   │── controllers/      → logic (CRUD)
+│   │    └── productController.js
+│   │── app.js            → main express app (middleware + routes)
+│   │── server.js         → start server (port listen)
+│
+│── .env                  → secret keys (DB_URI, PORT)
+│── package.json          → project config + dependencies
+│── README.md             → project details
+
+
+🔹 Example Flow
+
+server.js → app start કરાવે છે
+app.js → middlewares, routes load કરે છે
+routes/ → endpoint define કરે છે (e.g., /api/products)
+controllers/ → actual logic (DB માંથી data લાવવો, insert/update/delete કરવું)
+models/ → schema define (e.g., Product, User)
+config/db.js → MongoDB connect
+
+🔹 API Development Steps
+
+1. npm init -y
+2. Install dependencies:
+
+npm install express mongoose dotenv cors
+npm install --save-dev nodemon
+
+
+3.Create .env
+
+PORT=3000
+MONGO_URI=mongodb+srv://username:password@cluster0.mongodb.net/test
+
+
+4. Write server.js
+5. Connect MongoDB (db.js)
+6. Create Model (e.g., Product)
+7. Create Controller (CRUD logic)
+8. Create Routes (API endpoints)
+9. Test with Postman
+
+🔹 Example API Endpoints
+
+GET /api/products → બધા products
+GET /api/products/:id → specific product
+POST /api/products → નવો product add
+PUT /api/products/:id → product update
+DELETE /api/products/:id → product delete

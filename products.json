@@ -1,0 +1,72 @@
+[
+  {
+    "name": "iPhone 14 Pro",
+    "price": 1299,
+    "featured": true,
+    "reating": 4.9,
+    "company": "apple"
+  },
+  {
+    "name": "iPhone 13 Mini",
+    "price": 799,
+    "featured": false,
+    "reating": 4.7,
+    "company": "apple"
+  },
+  {
+    "name": "MacBook Air M2",
+    "price": 999,
+    "featured": true,
+    "reating": 4.8,
+    "company": "apple"
+  },
+  {
+    "name": "MacBook Pro 16",
+    "price": 2399,
+    "featured": true,
+    "reating": 4.9,
+    "company": "apple"
+  },
+  {
+    "name": "Galaxy S23 Ultra",
+    "price": 1199,
+    "featured": false,
+    "reating": 4.8,
+    "company": "samsung"
+  },
+  {
+    "name": "Galaxy Z Fold 4",
+    "price": 1799,
+    "featured": true,
+    "reating": 4.6,
+    "company": "samsung"
+  },
+  {
+    "name": "Dell XPS 13",
+    "price": 1299,
+    "featured": true,
+    "reating": 4.7,
+    "company": "dell"
+  },
+  {
+    "name": "Dell Inspiron 15",
+    "price": 899,
+    "featured": false,
+    "reating": 4.5,
+    "company": "dell"
+  },
+  {
+    "name": "Mi 13 Pro",
+    "price": 899,
+    "featured": false,
+    "reating": 4.6,
+    "company": "mi"
+  },
+  {
+    "name": "Mi Pad 5",
+    "price": 399,
+    "featured": true,
+    "reating": 4.4,
+    "company": "mi"
+  }
+]
